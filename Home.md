@@ -1,7 +1,7 @@
 ## CIC Code and Tables
-We maintain a student-course and student-record table which are used in all analyses. It is best to place all the code in the same directory, and paths to the data can be specified in `config.R`. Format of the tables is specified below. 
+We maintain a student-course and student-record table which are used in all analyses. It is best to place all the code in the same directory, and paths to the data can be specified in `config.R`. Below we describe the code organization, followed by the format of the tables. 
 
-`grade_penalty.R`: This is the main function. The header includes examples, options, and a record of updates that we required. The first few executable lines of this call `config.R` and `startup.R`. Depending on which options are set, this will dump plots to PDF. 
+`grade_penalty.R`: This is the main function. The header includes examples, options, and a record of updates that we required. The first few executable lines of this call `config.R` and `startup.R`. Depending on which options are set, this will dump plots to PDF. In principle, with all of your paths set correctly, you should be able to compile and run this to get results.
 
 `config.R`: This sets up the paths to data and code, some other local variables, and also specifies the list of courses to be analyzed. This needs to be set up locally by the user. Defaults are my own configuration at UMich.
 
